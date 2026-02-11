@@ -1,0 +1,7 @@
+{
+  "name": "Attendance Analytics Dashboard",
+  "description": "A high-performance attendance tracking and predictive analytics platform with AI-driven insights and real-time visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
