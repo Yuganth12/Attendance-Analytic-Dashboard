@@ -6,6 +6,21 @@ export enum AttendanceStatus {
   EXCUSED = 'EXCUSED'
 }
 
+export enum LeaveRequestStatus {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED'
+}
+
+export interface LeaveRequest {
+  id: string;
+  studentId: string;
+  startDate: string;
+  endDate: string;
+  reason: string;
+  status: LeaveRequestStatus;
+}
+
 export interface UserPreferences {
   notifications: boolean;
   darkMode: boolean;
@@ -46,4 +61,4 @@ export interface AttendanceAnalytics {
   lateCount: number;
 }
 
-export type ViewType = 'dashboard' | 'attendance' | 'students' | 'analytics' | 'settings';
+export type ViewType = 'dashboard' | 'attendance' | 'students' | 'analytics' | 'settings' | 'leaves';
